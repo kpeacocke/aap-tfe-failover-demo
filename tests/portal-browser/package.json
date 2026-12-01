@@ -7,6 +7,6 @@
     "test:contracts": "node --test live-state.test.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.64.1"
+    "@playwright/test": "1.65.1"
   }
 }
